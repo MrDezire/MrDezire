@@ -1,5 +1,14 @@
+```md
 # 💫 About Me:
-# Hi there 👋, I'm Husenbasha Mahammad Sompur<br><br>🎓 Electronics and Communication Engineering (ECE) student at KL University with a strong passion for technology, innovation, and problem-solving.<br><br>🚀 Over the years, I have worked across multiple domains, including:<br><br>* 📡 5G Networks and Simulation (5G-LENA, NS-3)<br>* ☁️ Core Network Management and Monitoring<br>* 📊 Data Visualization & Analytics (Grafana)<br>* 🤖 IoT Systems using Raspberry Pi, ESP32, and Sensors<br>* 🚁 Drone Technologies and Autonomous Systems<br>* 💻 Software Development and System Design<br>* 🌐 Full-Stack Web Development & UI/UX Design<br>* 🧠 Artificial Intelligence and Machine Learning<br>* 📈 Data Analysis and Automation<br><br>🔨 I enjoy building practical solutions that combine software, networking, electronics, and automation to solve real-world challenges.<br><br>🌱 Currently exploring advanced networking, distributed systems, AI-powered applications, drone ecosystems, and next-generation communication technologies.<br><br>💡 I believe in continuous learning, hands-on experimentation, and transforming ideas into impactful products.<br><br>📫 Open to collaborations, research opportunities, internships, and innovative projects.<br>
+Hi, I'm Husenbasha Mahammad Sompur, an Electronics and Communication Engineering (ECE) student at KL University.
+
+I have experience in 5G Networks (5G-LENA, NS-3), Core Network Management, Grafana, IoT using Raspberry Pi and ESP32, Drone Technologies, Software Development, Full-Stack Web Development, AI/ML, and Data Analytics.
+
+I enjoy building innovative solutions that combine software, networking, and electronics to solve real-world challenges. Currently exploring advanced networking, distributed systems, AI-powered applications, and next-generation communication technologies.
+
+Open to collaborations, research opportunities, internships, and innovative projects.
+```
+
 
 
 ## 🌐 Socials:
