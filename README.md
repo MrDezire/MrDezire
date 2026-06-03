@@ -1,13 +1,12 @@
 ```md
-# 💫 About Me:
+## About Me
+
 Hi, I'm Husenbasha Mahammad Sompur, an Electronics and Communication Engineering (ECE) student at KL University.
 
-I have experience in 5G Networks (5G-LENA, NS-3), Core Network Management, Grafana, IoT using Raspberry Pi and ESP32, Drone Technologies, Software Development, Full-Stack Web Development, AI/ML, and Data Analytics.
+My interests include 5G networks, IoT, drone technologies, software development, full-stack web development, AI/ML, data analytics, and system design. I have experience with 5G-LENA, NS-3, Grafana, Raspberry Pi, ESP32, and modern web technologies.
 
-I enjoy building innovative solutions that combine software, networking, and electronics to solve real-world challenges. Currently exploring advanced networking, distributed systems, AI-powered applications, and next-generation communication technologies.
+I enjoy building innovative solutions that combine software, networking, and electronics to solve real-world problems and am always eager to learn and explore emerging technologies.##
 
-Open to collaborations, research opportunities, internships, and innovative projects.
-```
 
 
 
