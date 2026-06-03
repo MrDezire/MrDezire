@@ -1,12 +1,10 @@
-```md
-## About Me
+# # About Me
 
-Hi, I'm Husenbasha Mahammad Sompur, an Electronics and Communication Engineering (ECE) student at KL University.
+#Hi, I'm Husenbasha Mahammad Sompur, an Electronics and Communication Engineering (ECE) student at KL University.
 
 My interests include 5G networks, IoT, drone technologies, software development, full-stack web development, AI/ML, data analytics, and system design. I have experience with 5G-LENA, NS-3, Grafana, Raspberry Pi, ESP32, and modern web technologies.
 
-I enjoy building innovative solutions that combine software, networking, and electronics to solve real-world problems and am always eager to learn and explore emerging technologies.##
-
+I enjoy building innovative solutions that combine software, networking, and electronics to solve real-world problems and am always eager to learn and explore emerging technologies.
 
 
 
